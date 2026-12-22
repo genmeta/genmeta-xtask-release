@@ -11,7 +11,7 @@ publish = false
 aws-credential-types = "1"
 aws-sdk-s3 = { version = "1", default-features = false, features = [
     "rt-tokio",
-    "rustls",
+    "default-https-client",
     "sigv4a",
 ] }
 cargo_metadata = "0.21"
